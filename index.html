@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>NexoraTech Solutions</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+}
+
+header{
+background:#3f51b5;
+color:white;
+text-align:center;
+padding:20px;
+font-size:30px;
+}
+
+.hero{
+position:relative;
+text-align:center;
+color:white;
+}
+
+.hero img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.hero-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:40px;
+background:rgba(0,0,0,0.5);
+padding:20px;
+}
+
+.about{
+padding:40px;
+text-align:center;
+font-size:18px;
+}
+
+.image-track{
+overflow:hidden;
+white-space:nowrap;
+background:#f2f2f2;
+padding:20px;
+}
+
+.track img{
+width:220px;
+height:150px;
+margin:10px;
+border-radius:10px;
+}
+
+.box-container{
+display:flex;
+justify-content:center;
+gap:40px;
+padding:40px;
+}
+
+.box{
+width:300px;
+border:2px solid black;
+padding:20px;
+border-radius:10px;
+}
+
+footer{
+background:#333;
+color:white;
+display:flex;
+justify-content:space-between;
+padding:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>NexoraTech Solutions</header>
+
+<div class="hero">
+<img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f">
+<div class="hero-text">Innovating Digital Intelligence</div>
+</div>
+
+<div class="about">
+<h2>About Company</h2>
+<p>
+NexoraTech Solutions specializes in artificial intelligence,
+cloud infrastructure, and smart enterprise systems.
+The company helps organizations transform digitally
+with modern technologies.
+</p>
+</div>
+
+<div class="image-track">
+<div class="track" id="track">
+
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+
+<img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b">
+
+<img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1">
+
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789">
+
+</div>
+</div>
+
+<div class="box-container">
+
+<div class="box">
+<h3>Company Details</h3>
+
+Founded: 2015 <br>
+Employees: 850 <br>
+Industry: Artificial Intelligence & Cloud Computing
+
+</div>
+
+<div class="box">
+<h3>Company Directors</h3>
+
+CEO: Daniel Roberts <br>
+CTO: Emily Johnson
+
+</div>
+
+</div>
+
+<footer>
+
+<div>
+Name: jyothsna<br>
+Contact: 8756897897<br>
+Email: jyothsna.tech@gmail.com <br>
+LinkedIn: linkedin.com/meghana <br>
+GitHub: github.com/meghana
+</div>
+
+<div>
+Street: MG Road <br>
+Town: Hyderabad <br>
+District: Hyderabad <br>
+State: Telangana <br>
+Country: India
+</div>
+
+</footer>
+
+<script>
+
+let track=document.getElementById("track")
+let position=0
+let direction=1
+
+function move(){
+
+position+=direction
+
+track.style.transform="translateX("+position+"px)"
+
+if(position>200 || position<-200){
+direction*=-1
+}
+
+}
+
+setInterval(move,30)
+
+</script>
+
+</body>
+</html>
